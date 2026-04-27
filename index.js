@@ -7,8 +7,7 @@ app.use(express.json());
 app.use(express.static('public'));
 
 const pool = new Pool({
-  connectionString: process.env.DATABASE_URL,
-  ssl: process.env.DATABASE_URL ? { rejectUnauthorized: false } : undefined
+  connectionString: process.env.DATABASE_URL
 });
 
 // Initialize table
